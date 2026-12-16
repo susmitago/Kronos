@@ -193,6 +193,8 @@ for i, pred_df in enumerate(pred_df_list):
     print(pred_df.head())
 ```
 
+See the [batch prediction example](examples/prediction_batch_example.py) for the complete input preparation and prediction flow.
+
 **Important Requirements for Batch Prediction:**
 - All series must have the same historical length (lookback window)
 - All series must have the same prediction length (`pred_len`)
@@ -238,7 +240,7 @@ The finetuning process is divided into four main steps:
 
 ### Step 1: Configure Your Experiment
 
-All settings for data, training, and model paths are centralized in `finetune/config.py`. Before running any scripts, please **modify the following paths** according to your environment:
+All settings for data, training, and model paths are centralized in [`finetune/config.py`](finetune/config.py). Before running any scripts, please **modify the following paths** according to your environment:
 
 *   `qlib_data_path`: Path to your local Qlib data directory.
 *   `dataset_path`: Directory where the processed train/validation/test pickle files will be saved.
